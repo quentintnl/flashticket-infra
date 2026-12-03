@@ -1,0 +1,37 @@
+# SLO « création de commande » : 99,9 % de succès sur 30 jours (budget d'erreur = 0,1 %).
+# Alerte de brûlure rapide (multi-fenêtre) : taux d'erreur > 14,4 x le budget sur 1 h ET sur 5 min
+# => 2 % du budget mensuel consommé en 1 h.
+# Le label release est obligatoire : Prometheus ne lit que les règles qui le portent (ruleSelector).
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: orders-slo
+  namespace: monitoring
+  labels:
+    release: kube-prometheus-stack
+spec:
+  groups:
+    - name: orders-slo
+      rules:
+        - record: orders:error_ratio:rate5m
+          expr: |
+            sum(rate(orders_probe_requests_total{result="error"}[5m]))
+            /
+            sum(rate(orders_probe_requests_total[5m]))
+        - record: orders:error_ratio:rate1h
+          expr: |
+            sum(rate(orders_probe_requests_total{result="error"}[1h]))
+            /
+            sum(rate(orders_probe_requests_total[1h]))
+        - alert: OrdersBudgetBurnFast
+          expr: |
+            orders:error_ratio:rate1h > (14.4 * 0.001)
+            and
+            orders:error_ratio:rate5m > (14.4 * 0.001)
+          for: 2m
+          labels:
+            severity: page
+          annotations:
+            summary: "Création de commande : le budget d'erreur brûle 14,4 fois trop vite"
+            description: "Taux d'erreur sur 5 min : {{ $value | humanizePercentage }}. À ce rythme, le budget mensuel du SLO 99,9 % est épuisé en environ 2 jours."
+            runbook_url: "http://localhost:3000/flashticket/flashticket-gitops/src/branch/main/runbooks/orders-slo.md"

@@ -1,0 +1,17 @@
+# Valeurs de départ : Prometheus + Alertmanager + Grafana (chart prometheus-community/kube-prometheus-stack).
+grafana:
+  adminPassword: flashticket-td3
+  additionalDataSources:
+    - name: Loki
+      type: loki
+      url: http://loki.monitoring:3100
+      access: proxy
+prometheus:
+  prometheusSpec:
+    retention: 2d
+    resources:
+      requests: { cpu: 100m, memory: 400Mi }
+alertmanager:
+  alertmanagerSpec:
+    resources:
+      requests: { cpu: 10m, memory: 50Mi }

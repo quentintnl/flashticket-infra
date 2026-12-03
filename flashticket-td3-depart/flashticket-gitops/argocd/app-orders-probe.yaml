@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: orders-probe
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: http://gitea.gitea.svc.cluster.local:3000/flashticket/flashticket-gitops.git
+    targetRevision: main
+    path: apps/orders-probe
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: flashticket
+  syncPolicy:
+    automated: { prune: true, selfHeal: true }
+    syncOptions: [CreateNamespace=true]
+    retry:                       # le ServiceMonitor attend les CRD de kube-prometheus-stack
+      limit: 10
+      backoff: { duration: 30s, maxDuration: 3m }

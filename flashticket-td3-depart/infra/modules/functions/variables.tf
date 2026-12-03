@@ -1,0 +1,12 @@
+variable "prefix" { type = string }
+variable "functions_dir" { type = string }
+variable "queue_url" { type = string }
+variable "queue_arn" { type = string }
+variable "orders_table" { type = string }
+variable "orders_table_arn" { type = string }
+variable "idempotency_table" { type = string }
+variable "idempotency_table_arn" { type = string }
+variable "stream_name" { type = string }
+variable "stream_arn" { type = string }
+variable "batch_size" { default = 10 }
+variable "timeout" { default = 10 }
