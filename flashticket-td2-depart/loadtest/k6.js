@@ -44,7 +44,11 @@ export default function () {
   const key = `k6-${__VU}-${__ITER}-${Date.now()}`;
   const res = http.post(
     __ENV.URL,
-    JSON.stringify({ eventId: "concert-2026", seats: 2, email: "load@example.com" }),
+    JSON.stringify({
+      eventId: "concert-2026",
+      seats: 2,
+      email: "load@example.com",
+    }),
     { headers: { "content-type": "application/json", "Idempotency-Key": key } },
   );
   const ok = check(res, { "202 accepté": (r) => r.status === 202 });
