@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1258" height="186" viewBox="0 0 1258 186">
+<style>text{font-family:"DejaVu Sans Mono",Consolas,Menlo,monospace;font-size:14px}</style>
+<rect width="1258" height="186" rx="8" fill="#0c0c0c"/>
+<rect width="1258" height="30" rx="8" fill="#2b2b2b"/><rect y="22" width="1258" height="8" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f56"/><circle cx="38" cy="15" r="6" fill="#ffbd2e"/><circle cx="58" cy="15" r="6" fill="#27c93f"/>
+<text x="80" y="20" fill="#bbbbbb">Partie&#160;B&#160;-&#160;sauvegarde&#160;continue&#160;toutes&#160;les&#160;120&#160;s&#160;(RPO&#160;5&#160;min)&#160;—&#160;2026-12-04&#160;13:47:49&#160;UTC</text>
+<text x="16" y="56"><tspan fill="#3b8eea">…/flashticket-td4-depart$&#160;</tspan><tspan fill="#ffffff">BACKUP_EVERY=120&#160;timeout&#160;250&#160;scripts/backup-orders.sh&#160;orders;&#160;echo&#160;&#x27;(boucle&#160;arrêtée&#160;après&#160;3&#160;itérations&#160;pour&#160;la&#160;capture)&#x27;</tspan></text>
+<text x="16" y="75" fill="#cccccc">13:47:51&#160;UTC&#160;:&#160;orders&#160;sauvegardée&#160;(62&#160;éléments)&#160;-&gt;&#160;backups/orders-20261204T134749Z.json</text>
+<text x="16" y="94" fill="#cccccc">13:49:56&#160;UTC&#160;:&#160;orders&#160;sauvegardée&#160;(62&#160;éléments)&#160;-&gt;&#160;backups/orders-20261204T134954Z.json</text>
+<text x="16" y="113" fill="#cccccc">13:52:00&#160;UTC&#160;:&#160;orders&#160;sauvegardée&#160;(62&#160;éléments)&#160;-&gt;&#160;backups/orders-20261204T135159Z.json</text>
+<text x="16" y="132" fill="#cccccc">(boucle&#160;arrêtée&#160;après&#160;3&#160;itérations&#160;pour&#160;la&#160;capture)</text>
+<text x="16" y="151" fill="#888888">(code&#160;retour&#160;:&#160;0)</text>
+</svg>

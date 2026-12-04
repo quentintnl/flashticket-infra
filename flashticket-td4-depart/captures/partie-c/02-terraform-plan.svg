@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1208" height="1041" viewBox="0 0 1208 1041">
+<style>text{font-family:"DejaVu Sans Mono",Consolas,Menlo,monospace;font-size:14px}</style>
+<rect width="1208" height="1041" rx="8" fill="#0c0c0c"/>
+<rect width="1208" height="30" rx="8" fill="#2b2b2b"/><rect y="22" width="1208" height="8" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f56"/><circle cx="38" cy="15" r="6" fill="#ffbd2e"/><circle cx="58" cy="15" r="6" fill="#27c93f"/>
+<text x="80" y="20" fill="#bbbbbb">Partie&#160;C&#160;-&#160;terraform&#160;plan&#160;des&#160;leviers&#160;(relu&#160;avant&#160;apply)&#160;—&#160;2026-12-04&#160;15:00:57&#160;UTC</text>
+<text x="16" y="56"><tspan fill="#3b8eea">…/flashticket-td4-depart$&#160;</tspan><tspan fill="#ffffff">cd&#160;../flashticket-td3-depart/infra/envs/dev&#160;&amp;&amp;&#160;terraform&#160;plan&#160;-no-color&#160;-out=leviers.tfplan&#160;|&#160;grep&#160;-vE&#160;&#x27;Refreshing</tspan></text>
+<text x="16" y="75" fill="#ffffff">&#160;&#160;state|Reading|Read&#160;complete|^\s*$&#x27;</text>
+<text x="16" y="94" fill="#cccccc">Terraform&#160;used&#160;the&#160;selected&#160;providers&#160;to&#160;generate&#160;the&#160;following&#160;execution</text>
+<text x="16" y="113" fill="#cccccc">plan.&#160;Resource&#160;actions&#160;are&#160;indicated&#160;with&#160;the&#160;following&#160;symbols:</text>
+<text x="16" y="132" fill="#cccccc">&#160;&#160;~&#160;update&#160;in-place</text>
+<text x="16" y="151" fill="#cccccc">Terraform&#160;will&#160;perform&#160;the&#160;following&#160;actions:</text>
+<text x="16" y="170" fill="#cccccc">&#160;&#160;#&#160;module.functions.aws_cloudwatch_log_group.create_order&#160;will&#160;be&#160;updated&#160;in-place</text>
+<text x="16" y="189" fill="#cccccc">&#160;&#160;~&#160;resource&#160;&quot;aws_cloudwatch_log_group&quot;&#160;&quot;create_order&quot;&#160;{</text>
+<text x="16" y="208" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;id&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=&#160;&quot;/aws/lambda/create-order&quot;</text>
+<text x="16" y="227" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;name&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=&#160;&quot;/aws/lambda/create-order&quot;</text>
+<text x="16" y="246" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;~&#160;retention_in_days&#160;=&#160;0&#160;-&gt;&#160;7</text>
+<text x="16" y="265" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;tags&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=&#160;{}</text>
+<text x="16" y="284" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#&#160;(6&#160;unchanged&#160;attributes&#160;hidden)</text>
+<text x="16" y="303" fill="#cccccc">&#160;&#160;&#160;&#160;}</text>
+<text x="16" y="322" fill="#cccccc">&#160;&#160;#&#160;module.functions.aws_cloudwatch_log_group.process_order&#160;will&#160;be&#160;updated&#160;in-place</text>
+<text x="16" y="341" fill="#cccccc">&#160;&#160;~&#160;resource&#160;&quot;aws_cloudwatch_log_group&quot;&#160;&quot;process_order&quot;&#160;{</text>
+<text x="16" y="360" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;id&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=&#160;&quot;/aws/lambda/process-order&quot;</text>
+<text x="16" y="379" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;name&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=&#160;&quot;/aws/lambda/process-order&quot;</text>
+<text x="16" y="398" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;~&#160;retention_in_days&#160;=&#160;0&#160;-&gt;&#160;7</text>
+<text x="16" y="417" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;tags&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=&#160;{}</text>
+<text x="16" y="436" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#&#160;(6&#160;unchanged&#160;attributes&#160;hidden)</text>
+<text x="16" y="455" fill="#cccccc">&#160;&#160;&#160;&#160;}</text>
+<text x="16" y="474" fill="#cccccc">&#160;&#160;#&#160;module.functions.aws_lambda_function.create_order&#160;will&#160;be&#160;updated&#160;in-place</text>
+<text x="16" y="493" fill="#cccccc">&#160;&#160;~&#160;resource&#160;&quot;aws_lambda_function&quot;&#160;&quot;create_order&quot;&#160;{</text>
+<text x="16" y="512" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;id&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=&#160;&quot;create-order&quot;</text>
+<text x="16" y="531" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;~&#160;memory_size&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=&#160;128&#160;-&gt;&#160;512</text>
+<text x="16" y="550" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;tags&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=&#160;{}</text>
+<text x="16" y="569" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#&#160;(28&#160;unchanged&#160;attributes&#160;hidden)</text>
+<text x="16" y="588" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#&#160;(4&#160;unchanged&#160;blocks&#160;hidden)</text>
+<text x="16" y="607" fill="#cccccc">&#160;&#160;&#160;&#160;}</text>
+<text x="16" y="626" fill="#cccccc">&#160;&#160;#&#160;module.functions.aws_lambda_function.process_order&#160;will&#160;be&#160;updated&#160;in-place</text>
+<text x="16" y="645" fill="#cccccc">&#160;&#160;~&#160;resource&#160;&quot;aws_lambda_function&quot;&#160;&quot;process_order&quot;&#160;{</text>
+<text x="16" y="664" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;id&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=&#160;&quot;process-order&quot;</text>
+<text x="16" y="683" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;~&#160;memory_size&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=&#160;128&#160;-&gt;&#160;512</text>
+<text x="16" y="702" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;tags&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=&#160;{}</text>
+<text x="16" y="721" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#&#160;(28&#160;unchanged&#160;attributes&#160;hidden)</text>
+<text x="16" y="740" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#&#160;(4&#160;unchanged&#160;blocks&#160;hidden)</text>
+<text x="16" y="759" fill="#cccccc">&#160;&#160;&#160;&#160;}</text>
+<text x="16" y="778" fill="#cccccc">Plan:&#160;0&#160;to&#160;add,&#160;4&#160;to&#160;change,&#160;0&#160;to&#160;destroy.</text>
+<text x="16" y="797" fill="#cccccc">Warning:&#160;AWS&#160;account&#160;ID&#160;not&#160;found&#160;for&#160;provider</text>
+<text x="16" y="816" fill="#cccccc">&#160;&#160;with&#160;provider[&quot;registry.terraform.io/hashicorp/aws&quot;],</text>
+<text x="16" y="835" fill="#cccccc">&#160;&#160;on&#160;providers.tf&#160;line&#160;1,&#160;in&#160;provider&#160;&quot;aws&quot;:</text>
+<text x="16" y="854" fill="#cccccc">&#160;&#160;&#160;1:&#160;provider&#160;&quot;aws&quot;&#160;{</text>
+<text x="16" y="873" fill="#cccccc">See</text>
+<text x="16" y="892" fill="#cccccc">https://registry.terraform.io/providers/hashicorp/aws/latest/docs#skip_requesting_account_id</text>
+<text x="16" y="911" fill="#cccccc">for&#160;implications.</text>
+<text x="16" y="930" fill="#cccccc">─────────────────────────────────────────────────────────────────────────────</text>
+<text x="16" y="949" fill="#cccccc">Saved&#160;the&#160;plan&#160;to:&#160;leviers.tfplan</text>
+<text x="16" y="968" fill="#cccccc">To&#160;perform&#160;exactly&#160;these&#160;actions,&#160;run&#160;the&#160;following&#160;command&#160;to&#160;apply:</text>
+<text x="16" y="987" fill="#cccccc">&#160;&#160;&#160;&#160;terraform&#160;apply&#160;&quot;leviers.tfplan&quot;</text>
+<text x="16" y="1006" fill="#888888">(code&#160;retour&#160;:&#160;0)</text>
+</svg>

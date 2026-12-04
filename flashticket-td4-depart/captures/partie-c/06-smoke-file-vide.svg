@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1266" height="376" viewBox="0 0 1266 376">
+<style>text{font-family:"DejaVu Sans Mono",Consolas,Menlo,monospace;font-size:14px}</style>
+<rect width="1266" height="376" rx="8" fill="#0c0c0c"/>
+<rect width="1266" height="30" rx="8" fill="#2b2b2b"/><rect y="22" width="1266" height="8" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f56"/><circle cx="38" cy="15" r="6" fill="#ffbd2e"/><circle cx="58" cy="15" r="6" fill="#27c93f"/>
+<text x="80" y="20" fill="#bbbbbb">Partie&#160;C&#160;-&#160;make&#160;smoke&#160;après&#160;leviers,&#160;file&#160;vidée&#160;(sans&#160;la&#160;charge&#160;k6)&#160;—&#160;2026-12-04&#160;15:13:44&#160;UTC</text>
+<text x="16" y="56"><tspan fill="#3b8eea">…/flashticket-td4-depart$&#160;</tspan><tspan fill="#ffffff">Q=$(aws&#160;sqs&#160;get-queue-url&#160;--queue-name&#160;flashticket-orders&#160;--query&#160;QueueUrl&#160;--output&#160;text);&#160;echo&#160;&quot;messages&#160;en&#160;file&#160;:&#160;$(aws</tspan></text>
+<text x="16" y="75" fill="#ffffff">&#160;&#160;sqs&#160;get-queue-attributes&#160;--queue-url&#160;$Q&#160;--attribute-names&#160;ApproximateNumberOfMessages&#160;--query</text>
+<text x="16" y="94" fill="#ffffff">&#160;&#160;Attributes.ApproximateNumberOfMessages&#160;--output&#160;text)&quot;;&#160;SMOKE_DLQ=0&#160;make&#160;smoke</text>
+<text x="16" y="113" fill="#cccccc">messages&#160;en&#160;file&#160;:&#160;0</text>
+<text x="16" y="132" fill="#cccccc">make&#160;-C&#160;../flashticket-td2-depart&#160;smoke</text>
+<text x="16" y="151" fill="#cccccc">make[1]:&#160;Entering&#160;directory&#160;&#x27;/mnt/c/Dev/MDS/m2/Infra/flashticket-infra/flashticket-td2-depart&#x27;</text>
+<text x="16" y="170" fill="#cccccc">bash&#160;scripts/smoke.sh</text>
+<text x="16" y="189" fill="#cccccc">==&#160;API</text>
+<text x="16" y="208" fill="#23d18b">&#160;&#160;[OK]&#160;requête&#160;valide&#160;:&#160;202</text>
+<text x="16" y="227" fill="#23d18b">&#160;&#160;[OK]&#160;sans&#160;Idempotency-Key&#160;:&#160;400</text>
+<text x="16" y="246" fill="#cccccc">==&#160;Idempotence&#160;(5&#160;envois,&#160;1&#160;commande)</text>
+<text x="16" y="265" fill="#23d18b">&#160;&#160;[OK]&#160;une&#160;seule&#160;commande&#160;pour&#160;5&#160;envois</text>
+<text x="16" y="284" fill="#cccccc"></text>
+<text x="16" y="303" fill="#cccccc">Tout&#160;est&#160;vert.</text>
+<text x="16" y="322" fill="#cccccc">make[1]:&#160;Leaving&#160;directory&#160;&#x27;/mnt/c/Dev/MDS/m2/Infra/flashticket-infra/flashticket-td2-depart&#x27;</text>
+<text x="16" y="341" fill="#888888">(code&#160;retour&#160;:&#160;0)</text>
+</svg>

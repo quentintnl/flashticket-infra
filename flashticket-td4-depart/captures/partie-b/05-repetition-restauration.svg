@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1241" height="338" viewBox="0 0 1241 338">
+<style>text{font-family:"DejaVu Sans Mono",Consolas,Menlo,monospace;font-size:14px}</style>
+<rect width="1241" height="338" rx="8" fill="#0c0c0c"/>
+<rect width="1241" height="30" rx="8" fill="#2b2b2b"/><rect y="22" width="1241" height="8" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f56"/><circle cx="38" cy="15" r="6" fill="#ffbd2e"/><circle cx="58" cy="15" r="6" fill="#27c93f"/>
+<text x="80" y="20" fill="#bbbbbb">Partie&#160;B&#160;-&#160;répétition&#160;:&#160;réimport&#160;de&#160;la&#160;sauvegarde&#160;dans&#160;une&#160;table&#160;de&#160;test&#160;—&#160;2026-12-04&#160;13:52:45&#160;UTC</text>
+<text x="16" y="56"><tspan fill="#3b8eea">…/flashticket-td4-depart$&#160;</tspan><tspan fill="#ffffff">aws&#160;dynamodb&#160;create-table&#160;--table-name&#160;orders-repetition&#160;--attribute-definitions&#160;AttributeName=orderId,AttributeType=S</tspan></text>
+<text x="16" y="75" fill="#ffffff">&#160;&#160;--key-schema&#160;AttributeName=orderId,KeyType=HASH&#160;--billing-mode&#160;PAY_PER_REQUEST&#160;--query&#160;TableDescription.TableStatus&#160;--output</text>
+<text x="16" y="94" fill="#ffffff">&#160;&#160;text&#160;&amp;&amp;&#160;aws&#160;dynamodb&#160;wait&#160;table-exists&#160;--table-name&#160;orders-repetition&#160;&amp;&amp;&#160;time&#160;scripts/restore-orders.sh</text>
+<text x="16" y="113" fill="#ffffff">&#160;&#160;backups/orders-latest.json&#160;orders-repetition&#160;&amp;&amp;&#160;aws&#160;dynamodb&#160;delete-table&#160;--table-name&#160;orders-repetition&#160;--query</text>
+<text x="16" y="132" fill="#ffffff">&#160;&#160;TableDescription.TableName&#160;--output&#160;text</text>
+<text x="16" y="151" fill="#cccccc">ACTIVE</text>
+<text x="16" y="170" fill="#cccccc">62&#160;éléments,&#160;3&#160;lots</text>
+<text x="16" y="189" fill="#cccccc">Restauré&#160;:&#160;62&#160;éléments&#160;dans&#160;orders-repetition</text>
+<text x="16" y="208" fill="#cccccc">orders-repetition</text>
+<text x="16" y="227" fill="#cccccc"></text>
+<text x="16" y="246" fill="#cccccc">real&#160;&#160;&#160;&#160;0m6.607s</text>
+<text x="16" y="265" fill="#cccccc">user&#160;&#160;&#160;&#160;0m4.955s</text>
+<text x="16" y="284" fill="#cccccc">sys&#160;0m0.632s</text>
+<text x="16" y="303" fill="#888888">(code&#160;retour&#160;:&#160;0)</text>
+</svg>

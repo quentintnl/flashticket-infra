@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1292" height="699" viewBox="0 0 1292 699">
+<style>text{font-family:"DejaVu Sans Mono",Consolas,Menlo,monospace;font-size:14px}</style>
+<rect width="1292" height="699" rx="8" fill="#0c0c0c"/>
+<rect width="1292" height="30" rx="8" fill="#2b2b2b"/><rect y="22" width="1292" height="8" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f56"/><circle cx="38" cy="15" r="6" fill="#ffbd2e"/><circle cx="58" cy="15" r="6" fill="#27c93f"/>
+<text x="80" y="20" fill="#bbbbbb">Partie&#160;B&#160;étape&#160;2&#160;-&#160;réimport&#160;par&#160;lots&#160;de&#160;25&#160;(batch-write-item),&#160;répétition&#160;sur&#160;table&#160;de&#160;test&#160;—&#160;2026-12-04&#160;13:54:58&#160;UTC</text>
+<text x="16" y="56"><tspan fill="#3b8eea">…/flashticket-td4-depart$&#160;</tspan><tspan fill="#ffffff">unset&#160;-f&#160;aws;&#160;bash&#160;-v&#160;backups/reimport-lots.sh</tspan></text>
+<text x="16" y="75" fill="#cccccc">set&#160;-e</text>
+<text x="16" y="94" fill="#cccccc">T=orders-repetition</text>
+<text x="16" y="113" fill="#cccccc">aws&#160;dynamodb&#160;create-table&#160;--table-name&#160;$T&#160;--attribute-definitions&#160;AttributeName=orderId,AttributeType=S&#160;--key-schema&#160;AttributeName=orderId,KeyType=HAS</text>
+<text x="16" y="132" fill="#cccccc">H&#160;--billing-mode&#160;PAY_PER_REQUEST&#160;--query&#160;TableDescription.TableStatus&#160;--output&#160;text</text>
+<text x="16" y="151" fill="#cccccc">ACTIVE</text>
+<text x="16" y="170" fill="#cccccc">aws&#160;dynamodb&#160;wait&#160;table-exists&#160;--table-name&#160;$T</text>
+<text x="16" y="189" fill="#cccccc">mkdir&#160;-p&#160;backups/lots</text>
+<text x="16" y="208" fill="#cccccc">python3&#160;-c&#160;&quot;import&#160;json;&#160;it=json.load(open(&#x27;backups/orders.json&#x27;))[&#x27;Items&#x27;];&#160;[json.dump({&#x27;$T&#x27;:[{&#x27;PutRequest&#x27;:{&#x27;Item&#x27;:x}}&#160;for&#160;x&#160;in&#160;it[i:i+25]]},&#160;open(f</text>
+<text x="16" y="227" fill="#cccccc">&#x27;backups/lots/lot-{i//25}.json&#x27;,&#x27;w&#x27;))&#160;for&#160;i&#160;in&#160;range(0,len(it),25)]&quot;</text>
+<text x="16" y="246" fill="#cccccc">ls&#160;backups/lots/</text>
+<text x="16" y="265" fill="#cccccc">lot-0.json</text>
+<text x="16" y="284" fill="#cccccc">lot-1.json</text>
+<text x="16" y="303" fill="#cccccc">lot-2.json</text>
+<text x="16" y="322" fill="#cccccc">for&#160;lot&#160;in&#160;backups/lots/lot-*.json;&#160;do&#160;echo&#160;&quot;==&#160;$lot&quot;;&#160;aws&#160;dynamodb&#160;batch-write-item&#160;--request-items&#160;file://$lot&#160;--output&#160;json;&#160;done</text>
+<text x="16" y="341" fill="#cccccc">==&#160;backups/lots/lot-0.json</text>
+<text x="16" y="360" fill="#cccccc">{</text>
+<text x="16" y="379" fill="#cccccc">&#160;&#160;&#160;&#160;&quot;UnprocessedItems&quot;:&#160;{}</text>
+<text x="16" y="398" fill="#cccccc">}</text>
+<text x="16" y="417" fill="#cccccc">==&#160;backups/lots/lot-1.json</text>
+<text x="16" y="436" fill="#cccccc">{</text>
+<text x="16" y="455" fill="#cccccc">&#160;&#160;&#160;&#160;&quot;UnprocessedItems&quot;:&#160;{}</text>
+<text x="16" y="474" fill="#cccccc">}</text>
+<text x="16" y="493" fill="#cccccc">==&#160;backups/lots/lot-2.json</text>
+<text x="16" y="512" fill="#cccccc">{</text>
+<text x="16" y="531" fill="#cccccc">&#160;&#160;&#160;&#160;&quot;UnprocessedItems&quot;:&#160;{}</text>
+<text x="16" y="550" fill="#cccccc">}</text>
+<text x="16" y="569" fill="#cccccc">echo&#160;&quot;Éléments&#160;dans&#160;$T&#160;:&#160;$(aws&#160;dynamodb&#160;scan&#160;--table-name&#160;$T&#160;--select&#160;COUNT&#160;--query&#160;Count&#160;--output&#160;text)&#160;/&#160;$(python3&#160;-c&#160;&quot;import&#160;json;&#160;print(json.load(</text>
+<text x="16" y="588" fill="#cccccc">open(&#x27;backups/orders.json&#x27;))[&#x27;Count&#x27;])&quot;)&#160;sauvegardés&quot;</text>
+<text x="16" y="607" fill="#cccccc">Éléments&#160;dans&#160;orders-repetition&#160;:&#160;62&#160;/&#160;62&#160;sauvegardés</text>
+<text x="16" y="626" fill="#cccccc">aws&#160;dynamodb&#160;delete-table&#160;--table-name&#160;$T&#160;--query&#160;TableDescription.TableName&#160;--output&#160;text&#160;&gt;/dev/null&#160;&amp;&amp;&#160;echo&#160;&quot;table&#160;de&#160;test&#160;$T&#160;supprimée&quot;</text>
+<text x="16" y="645" fill="#cccccc">table&#160;de&#160;test&#160;orders-repetition&#160;supprimée</text>
+<text x="16" y="664" fill="#888888">(code&#160;retour&#160;:&#160;0)</text>
+</svg>

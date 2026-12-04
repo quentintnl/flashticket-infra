@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1224" height="148" viewBox="0 0 1224 148">
+<style>text{font-family:"DejaVu Sans Mono",Consolas,Menlo,monospace;font-size:14px}</style>
+<rect width="1224" height="148" rx="8" fill="#0c0c0c"/>
+<rect width="1224" height="30" rx="8" fill="#2b2b2b"/><rect y="22" width="1224" height="8" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f56"/><circle cx="38" cy="15" r="6" fill="#ffbd2e"/><circle cx="58" cy="15" r="6" fill="#27c93f"/>
+<text x="80" y="20" fill="#bbbbbb">Partie&#160;B&#160;-&#160;sauvegarde&#160;native&#160;(méthode&#160;A)&#160;—&#160;2026-12-04&#160;13:52:43&#160;UTC</text>
+<text x="16" y="56"><tspan fill="#3b8eea">…/flashticket-td4-depart$&#160;</tspan><tspan fill="#ffffff">aws&#160;dynamodb&#160;create-backup&#160;--table-name&#160;orders&#160;--backup-name&#160;orders-j4&#160;--query&#160;BackupDetails.BackupArn&#160;--output&#160;text</tspan></text>
+<text x="16" y="75" fill="#cccccc"></text>
+<text x="16" y="94" fill="#f14c4c">aws:&#160;[ERROR]:&#160;An&#160;error&#160;occurred&#160;(UnknownOperationException)&#160;when&#160;calling&#160;the&#160;CreateBackup&#160;operation:&#160;An&#160;unknown&#160;operation&#160;was&#160;requested.</text>
+<text x="16" y="113" fill="#888888">(code&#160;retour&#160;:&#160;254)</text>
+</svg>

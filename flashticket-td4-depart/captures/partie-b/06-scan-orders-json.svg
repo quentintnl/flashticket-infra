@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1048" height="186" viewBox="0 0 1048 186">
+<style>text{font-family:"DejaVu Sans Mono",Consolas,Menlo,monospace;font-size:14px}</style>
+<rect width="1048" height="186" rx="8" fill="#0c0c0c"/>
+<rect width="1048" height="30" rx="8" fill="#2b2b2b"/><rect y="22" width="1048" height="8" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f56"/><circle cx="38" cy="15" r="6" fill="#ffbd2e"/><circle cx="58" cy="15" r="6" fill="#27c93f"/>
+<text x="80" y="20" fill="#bbbbbb">Partie&#160;B&#160;étape&#160;2&#160;-&#160;export&#160;portable&#160;(commande&#160;de&#160;la&#160;slide)&#160;—&#160;2026-12-04&#160;13:54:15&#160;UTC</text>
+<text x="16" y="56"><tspan fill="#3b8eea">…/flashticket-td4-depart$&#160;</tspan><tspan fill="#ffffff">aws&#160;dynamodb&#160;scan&#160;--table-name&#160;orders&#160;&gt;&#160;backups/orders.json&#160;&amp;&amp;&#160;python3&#160;-c&#160;&#x27;import&#160;json;</tspan></text>
+<text x="16" y="75" fill="#ffffff">&#160;&#160;d=json.load(open(&quot;backups/orders.json&quot;));&#160;print(&quot;backups/orders.json&#160;:&quot;,&#160;d[&quot;Count&quot;],&#160;&quot;commandes,&#160;dernière&#160;createdAt&#160;:&quot;,</text>
+<text x="16" y="94" fill="#ffffff">&#160;&#160;max(i[&quot;createdAt&quot;][&quot;S&quot;]&#160;for&#160;i&#160;in&#160;d[&quot;Items&quot;]&#160;if&#160;&quot;createdAt&quot;&#160;in&#160;i))&#x27;&#160;&amp;&amp;&#160;ls&#160;-l&#160;backups/orders.json</text>
+<text x="16" y="113" fill="#cccccc">backups/orders.json&#160;:&#160;62&#160;commandes,&#160;dernière&#160;createdAt&#160;:&#160;2026-12-04T13:47:25.297Z</text>
+<text x="16" y="132" fill="#cccccc">-rwxrwxrwx&#160;1&#160;arzon&#160;arzon&#160;43046&#160;Dec&#160;&#160;4&#160;14:54&#160;backups/orders.json</text>
+<text x="16" y="151" fill="#888888">(code&#160;retour&#160;:&#160;0)</text>
+</svg>

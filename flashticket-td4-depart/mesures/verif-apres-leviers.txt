@@ -1,0 +1,60 @@
+== Vérification « apres-leviers » : 2026-12-04T15:02:39Z
+
+== 1. Configuration appliquée
+fonction create-order : mémoire 512 Mo
+fonction process-order : mémoire 512 Mo
+journaux /aws/lambda/create-order : rétention 7 jours
+journaux /aws/lambda/process-order : rétention 7 jours
+table idempotency : TTL ENABLED	ttl
+table orders : TTL DISABLED	None
+
+== 2. Charge de 3m face aux SLO (p95 < 500 ms, erreurs < 0,1 %)
+
+     ✓ commande acceptée (2xx)
+
+     checks.........................: 100.00% 1966 out of 1966
+     data_received..................: 861 kB  3.9 kB/s
+     data_sent......................: 601 kB  2.7 kB/s
+     http_req_blocked...............: avg=50.63µs min=5.02µs  med=8.75µs   max=53.28ms p(90)=25.12µs  p(95)=32.8µs  
+     http_req_connecting............: avg=6.38µs  min=0s      med=0s       max=1.08ms  p(90)=0s       p(95)=0s      
+     http_req_duration..............: avg=63.27ms min=22.18ms med=42.32ms  max=3.65s   p(90)=70.1ms   p(95)=112.79ms
+       { expected_response:true }...: avg=63.27ms min=22.18ms med=42.32ms  max=3.65s   p(90)=70.1ms   p(95)=112.79ms
+     ✓ { scenario:leviers }.........: avg=58.27ms min=22.18ms med=42.2ms   max=1.87s   p(90)=70.39ms  p(95)=113.22ms
+     http_req_failed................: 0.00%   0 out of 1966
+     ✓ { scenario:leviers }.........: 0.00%   0 out of 1801
+     http_req_receiving.............: avg=199.8µs min=68.48µs med=179.34µs max=1.87ms  p(90)=278.66µs p(95)=353.96µs
+     http_req_sending...............: avg=98.94µs min=23.92µs med=87.87µs  max=1.53ms  p(90)=142.01µs p(95)=166.55µs
+     http_req_tls_handshaking.......: avg=0s      min=0s      med=0s       max=0s      p(90)=0s       p(95)=0s      
+     http_req_waiting...............: avg=62.97ms min=22.02ms med=42.01ms  max=3.65s   p(90)=69.81ms  p(95)=112.47ms
+     http_reqs......................: 1966    8.98456/s
+     iteration_duration.............: avg=56.98ms min=22.55ms med=42.7ms   max=2.62s   p(90)=68.79ms  p(95)=102.3ms 
+     iterations.....................: 1966    8.98456/s
+     vus............................: 0       min=0            max=4 
+     vus_max........................: 30      min=30           max=30
+
+
+== 3. Fraîcheur du traitement : file vidée 60 s après la charge ?
+messages encore en file : 797
+
+== 4. make smoke
+make -C ../flashticket-td2-depart smoke
+make[1]: Entering directory '/mnt/c/Dev/MDS/m2/Infra/flashticket-infra/flashticket-td2-depart'
+bash scripts/smoke.sh
+== API
+  [OK] requête valide : 202
+  [OK] sans Idempotency-Key : 400
+== Idempotence (5 envois, 1 commande)
+  [KO] 0 commandes pour 5 envois (1 attendue)
+== Message empoisonné (jusqu'à 4 min : 3 tentatives x 60 s de visibilité)
+  [OK] message en DLQ après 262 s
+
+Des tests ont échoué.
+make[1]: *** [Makefile:31: smoke] Error 1
+make[1]: Leaving directory '/mnt/c/Dev/MDS/m2/Infra/flashticket-infra/flashticket-td2-depart'
+make: *** [Makefile:3: smoke] Error 2
+
+== Verdict
+[OK] latence et disponibilité dans les SLO
+[KO] la file n'est pas vidée en 60 s
+[KO] make smoke en échec
+Résultat enregistré dans mesures/verif-apres-leviers.txt

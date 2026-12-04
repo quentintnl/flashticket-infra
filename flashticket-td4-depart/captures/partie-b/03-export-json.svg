@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1191" height="243" viewBox="0 0 1191 243">
+<style>text{font-family:"DejaVu Sans Mono",Consolas,Menlo,monospace;font-size:14px}</style>
+<rect width="1191" height="243" rx="8" fill="#0c0c0c"/>
+<rect width="1191" height="30" rx="8" fill="#2b2b2b"/><rect y="22" width="1191" height="8" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f56"/><circle cx="38" cy="15" r="6" fill="#ffbd2e"/><circle cx="58" cy="15" r="6" fill="#27c93f"/>
+<text x="80" y="20" fill="#bbbbbb">Partie&#160;B&#160;-&#160;export&#160;portable&#160;avant&#160;le&#160;game&#160;day&#160;(méthode&#160;B)&#160;—&#160;2026-12-04&#160;13:47:45&#160;UTC</text>
+<text x="16" y="56"><tspan fill="#3b8eea">…/flashticket-td4-depart$&#160;</tspan><tspan fill="#ffffff">scripts/backup-orders.sh&#160;orders&#160;&amp;&amp;&#160;scripts/backup-orders.sh&#160;idempotency&#160;&amp;&amp;&#160;ls&#160;-l&#160;--time-style=+%H:%M:%S&#160;backups/</tspan></text>
+<text x="16" y="75" fill="#cccccc">13:47:47&#160;UTC&#160;:&#160;orders&#160;sauvegardée&#160;(62&#160;éléments)&#160;-&gt;&#160;backups/orders-20261204T134745Z.json</text>
+<text x="16" y="94" fill="#cccccc">13:47:49&#160;UTC&#160;:&#160;idempotency&#160;sauvegardée&#160;(62&#160;éléments)&#160;-&gt;&#160;backups/idempotency-20261204T134747Z.json</text>
+<text x="16" y="113" fill="#cccccc">total&#160;144</text>
+<text x="16" y="132" fill="#cccccc">-rwxrwxrwx&#160;1&#160;arzon&#160;arzon&#160;25510&#160;14:47:49&#160;idempotency-20261204T134747Z.json</text>
+<text x="16" y="151" fill="#cccccc">-rwxrwxrwx&#160;1&#160;arzon&#160;arzon&#160;25510&#160;14:47:49&#160;idempotency-latest.json</text>
+<text x="16" y="170" fill="#cccccc">-rwxrwxrwx&#160;1&#160;arzon&#160;arzon&#160;43046&#160;14:47:47&#160;orders-20261204T134745Z.json</text>
+<text x="16" y="189" fill="#cccccc">-rwxrwxrwx&#160;1&#160;arzon&#160;arzon&#160;43046&#160;14:47:47&#160;orders-latest.json</text>
+<text x="16" y="208" fill="#888888">(code&#160;retour&#160;:&#160;0)</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1233" height="376" viewBox="0 0 1233 376">
+<style>text{font-family:"DejaVu Sans Mono",Consolas,Menlo,monospace;font-size:14px}</style>
+<rect width="1233" height="376" rx="8" fill="#0c0c0c"/>
+<rect width="1233" height="30" rx="8" fill="#2b2b2b"/><rect y="22" width="1233" height="8" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f56"/><circle cx="38" cy="15" r="6" fill="#ffbd2e"/><circle cx="58" cy="15" r="6" fill="#27c93f"/>
+<text x="80" y="20" fill="#bbbbbb">Partie&#160;C&#160;-&#160;terraform&#160;apply&#160;leviers.tfplan&#160;—&#160;2026-12-04&#160;15:01:40&#160;UTC</text>
+<text x="16" y="56"><tspan fill="#3b8eea">…/flashticket-td4-depart$&#160;</tspan><tspan fill="#ffffff">cd&#160;../flashticket-td3-depart/infra/envs/dev&#160;&amp;&amp;&#160;terraform&#160;apply&#160;-no-color&#160;leviers.tfplan&#160;|&#160;grep&#160;-vE&#160;&#x27;^\s*$&#x27;&#160;|&#160;tail&#160;-14</tspan></text>
+<text x="16" y="75" fill="#cccccc">Warning:&#160;AWS&#160;account&#160;ID&#160;not&#160;found&#160;for&#160;provider</text>
+<text x="16" y="94" fill="#cccccc">&#160;&#160;with&#160;provider[&quot;registry.terraform.io/hashicorp/aws&quot;],</text>
+<text x="16" y="113" fill="#cccccc">&#160;&#160;on&#160;providers.tf&#160;line&#160;1,&#160;in&#160;provider&#160;&quot;aws&quot;:</text>
+<text x="16" y="132" fill="#cccccc">&#160;&#160;&#160;1:&#160;provider&#160;&quot;aws&quot;&#160;{</text>
+<text x="16" y="151" fill="#cccccc">See</text>
+<text x="16" y="170" fill="#cccccc">https://registry.terraform.io/providers/hashicorp/aws/latest/docs#skip_requesting_account_id</text>
+<text x="16" y="189" fill="#cccccc">for&#160;implications.</text>
+<text x="16" y="208" fill="#23d18b">Apply&#160;complete!&#160;Resources:&#160;0&#160;added,&#160;4&#160;changed,&#160;0&#160;destroyed.</text>
+<text x="16" y="227" fill="#cccccc">Outputs:</text>
+<text x="16" y="246" fill="#cccccc">create_order_url&#160;=&#160;&quot;http://pxeeafmv9z7ddflnil3tfoa3y9go0hho.lambda-url.eu-west-3.localhost.localstack.cloud:4566/&quot;</text>
+<text x="16" y="265" fill="#cccccc">dlq_url&#160;=&#160;&quot;http://sqs.eu-west-3.localhost.localstack.cloud:4566/000000000000/flashticket-orders-dlq&quot;</text>
+<text x="16" y="284" fill="#cccccc">queue_url&#160;=&#160;&quot;http://sqs.eu-west-3.localhost.localstack.cloud:4566/000000000000/flashticket-orders&quot;</text>
+<text x="16" y="303" fill="#cccccc">stream_name&#160;=&#160;&quot;flashticket-sales&quot;</text>
+<text x="16" y="322" fill="#cccccc">vpc_id&#160;=&#160;&quot;vpc-a4008d54&quot;</text>
+<text x="16" y="341" fill="#888888">(code&#160;retour&#160;:&#160;0)</text>
+</svg>

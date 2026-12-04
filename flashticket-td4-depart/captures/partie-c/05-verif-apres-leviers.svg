@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1006" height="813" viewBox="0 0 1006 813">
+<style>text{font-family:"DejaVu Sans Mono",Consolas,Menlo,monospace;font-size:14px}</style>
+<rect width="1006" height="813" rx="8" fill="#0c0c0c"/>
+<rect width="1006" height="30" rx="8" fill="#2b2b2b"/><rect y="22" width="1006" height="8" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f56"/><circle cx="38" cy="15" r="6" fill="#ffbd2e"/><circle cx="58" cy="15" r="6" fill="#27c93f"/>
+<text x="80" y="20" fill="#bbbbbb">Partie&#160;C&#160;-&#160;scripts/verif-leviers.sh&#160;apres-leviers&#160;(512&#160;Mo,&#160;rétention&#160;7&#160;j)&#160;—&#160;2026-12-04&#160;15:14:23&#160;UTC</text>
+<text x="16" y="56"><tspan fill="#3b8eea">…/flashticket-td4-depart$&#160;</tspan><tspan fill="#ffffff">scripts/resume-verif.sh&#160;mesures/verif-apres-leviers.txt</tspan></text>
+<text x="16" y="75" fill="#cccccc">==&#160;Vérification&#160;«&#160;apres-leviers&#160;»&#160;:&#160;2026-12-04T15:02:39Z</text>
+<text x="16" y="94" fill="#cccccc">==&#160;1.&#160;Configuration&#160;appliquée</text>
+<text x="16" y="113" fill="#cccccc">fonction&#160;create-order&#160;:&#160;mémoire&#160;512&#160;Mo</text>
+<text x="16" y="132" fill="#cccccc">fonction&#160;process-order&#160;:&#160;mémoire&#160;512&#160;Mo</text>
+<text x="16" y="151" fill="#cccccc">journaux&#160;/aws/lambda/create-order&#160;:&#160;rétention&#160;7&#160;jours</text>
+<text x="16" y="170" fill="#cccccc">journaux&#160;/aws/lambda/process-order&#160;:&#160;rétention&#160;7&#160;jours</text>
+<text x="16" y="189" fill="#cccccc">table&#160;idempotency&#160;:&#160;TTL&#160;ENABLED&#160;ttl</text>
+<text x="16" y="208" fill="#cccccc">table&#160;orders&#160;:&#160;TTL&#160;DISABLED&#160;None</text>
+<text x="16" y="227" fill="#f14c4c">==&#160;2.&#160;Charge&#160;de&#160;3m&#160;face&#160;aux&#160;SLO&#160;(p95&#160;&lt;&#160;500&#160;ms,&#160;erreurs&#160;&lt;&#160;0,1&#160;%)</text>
+<text x="16" y="246" fill="#23d18b">&#160;&#160;&#160;&#160;&#160;✓&#160;commande&#160;acceptée&#160;(2xx)</text>
+<text x="16" y="265" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;checks.........................:&#160;100.00%&#160;1966&#160;out&#160;of&#160;1966</text>
+<text x="16" y="284" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;http_req_duration..............:&#160;avg=63.27ms&#160;min=22.18ms&#160;med=42.32ms&#160;&#160;max=3.65s&#160;&#160;&#160;p(90)=70.1ms&#160;&#160;&#160;p(95)=112.79ms</text>
+<text x="16" y="303" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;&#160;&#160;{&#160;expected_response:true&#160;}...:&#160;avg=63.27ms&#160;min=22.18ms&#160;med=42.32ms&#160;&#160;max=3.65s&#160;&#160;&#160;p(90)=70.1ms&#160;&#160;&#160;p(95)=112.79ms</text>
+<text x="16" y="322" fill="#23d18b">&#160;&#160;&#160;&#160;&#160;✓&#160;{&#160;scenario:leviers&#160;}.........:&#160;avg=58.27ms&#160;min=22.18ms&#160;med=42.2ms&#160;&#160;&#160;max=1.87s&#160;&#160;&#160;p(90)=70.39ms&#160;&#160;p(95)=113.22ms</text>
+<text x="16" y="341" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;http_req_failed................:&#160;0.00%&#160;&#160;&#160;0&#160;out&#160;of&#160;1966</text>
+<text x="16" y="360" fill="#23d18b">&#160;&#160;&#160;&#160;&#160;✓&#160;{&#160;scenario:leviers&#160;}.........:&#160;0.00%&#160;&#160;&#160;0&#160;out&#160;of&#160;1801</text>
+<text x="16" y="379" fill="#cccccc">&#160;&#160;&#160;&#160;&#160;http_reqs......................:&#160;1966&#160;&#160;&#160;&#160;8.98456/s</text>
+<text x="16" y="398" fill="#cccccc">==&#160;3.&#160;Fraîcheur&#160;du&#160;traitement&#160;:&#160;file&#160;vidée&#160;60&#160;s&#160;après&#160;la&#160;charge&#160;?</text>
+<text x="16" y="417" fill="#cccccc">messages&#160;encore&#160;en&#160;file&#160;:&#160;797</text>
+<text x="16" y="436" fill="#cccccc">==&#160;4.&#160;make&#160;smoke</text>
+<text x="16" y="455" fill="#cccccc">make&#160;-C&#160;../flashticket-td2-depart&#160;smoke</text>
+<text x="16" y="474" fill="#cccccc">bash&#160;scripts/smoke.sh</text>
+<text x="16" y="493" fill="#cccccc">==&#160;API</text>
+<text x="16" y="512" fill="#23d18b">&#160;&#160;[OK]&#160;requête&#160;valide&#160;:&#160;202</text>
+<text x="16" y="531" fill="#23d18b">&#160;&#160;[OK]&#160;sans&#160;Idempotency-Key&#160;:&#160;400</text>
+<text x="16" y="550" fill="#cccccc">==&#160;Idempotence&#160;(5&#160;envois,&#160;1&#160;commande)</text>
+<text x="16" y="569" fill="#f14c4c">&#160;&#160;[KO]&#160;0&#160;commandes&#160;pour&#160;5&#160;envois&#160;(1&#160;attendue)</text>
+<text x="16" y="588" fill="#cccccc">==&#160;Message&#160;empoisonné&#160;(jusqu&#x27;à&#160;4&#160;min&#160;:&#160;3&#160;tentatives&#160;x&#160;60&#160;s&#160;de&#160;visibilité)</text>
+<text x="16" y="607" fill="#23d18b">&#160;&#160;[OK]&#160;message&#160;en&#160;DLQ&#160;après&#160;262&#160;s</text>
+<text x="16" y="626" fill="#cccccc">Des&#160;tests&#160;ont&#160;échoué.</text>
+<text x="16" y="645" fill="#f14c4c">make[1]:&#160;***&#160;[Makefile:31:&#160;smoke]&#160;Error&#160;1</text>
+<text x="16" y="664" fill="#f14c4c">make:&#160;***&#160;[Makefile:3:&#160;smoke]&#160;Error&#160;2</text>
+<text x="16" y="683" fill="#cccccc">==&#160;Verdict</text>
+<text x="16" y="702" fill="#23d18b">[OK]&#160;latence&#160;et&#160;disponibilité&#160;dans&#160;les&#160;SLO</text>
+<text x="16" y="721" fill="#f14c4c">[KO]&#160;la&#160;file&#160;n&#x27;est&#160;pas&#160;vidée&#160;en&#160;60&#160;s</text>
+<text x="16" y="740" fill="#f14c4c">[KO]&#160;make&#160;smoke&#160;en&#160;échec</text>
+<text x="16" y="759" fill="#cccccc">Résultat&#160;enregistré&#160;dans&#160;mesures/verif-apres-leviers.txt</text>
+<text x="16" y="778" fill="#888888">(code&#160;retour&#160;:&#160;0)</text>
+</svg>
