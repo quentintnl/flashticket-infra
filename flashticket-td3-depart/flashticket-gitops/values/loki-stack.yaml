@@ -1,0 +1,14 @@
+# Valeurs de départ : Loki + Promtail (chart grafana/loki-stack). Grafana vient de kube-prometheus-stack.
+loki:
+  enabled: true
+  image:
+    tag: 2.9.3       # le chart livre Loki 2.6.1 : le test de la source dans Grafana 11 échoue (vector() inconnu)
+  persistence:
+    enabled: false
+promtail:
+  enabled: true
+grafana:
+  enabled: false
+  sidecar:
+    datasources:
+      enabled: false   # sinon le chart crée une 2e source « Loki » marquée par défaut : conflit dans Grafana

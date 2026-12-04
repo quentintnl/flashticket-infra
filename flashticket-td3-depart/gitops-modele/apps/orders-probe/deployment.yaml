@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: orders-probe
+  namespace: flashticket
+  labels: { app: orders-probe }
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: orders-probe }
+  template:
+    metadata:
+      labels: { app: orders-probe }
+    spec:
+      containers:
+        - name: orders-probe
+          image: orders-probe:td3          # image importée dans k3d : voir le Makefile
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: TARGET_URL             # sortie Terraform create_order_url (résolue vers host.k3d.internal par make dns)
+              value: "http://REMPLACER_PAR_API_ID.lambda-url.eu-west-3.localhost.localstack.cloud:4566/"
+            - name: INTERVAL
+              value: "5s"
+          ports:
+            - { name: metrics, containerPort: 9100 }
+          readinessProbe:
+            httpGet: { path: /healthz, port: metrics }
+          resources:
+            requests: { cpu: 10m, memory: 16Mi }
+            limits: { memory: 64Mi }

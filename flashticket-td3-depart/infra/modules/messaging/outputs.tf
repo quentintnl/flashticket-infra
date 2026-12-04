@@ -1,0 +1,9 @@
+output "queue_url" { value = aws_sqs_queue.orders.url }
+output "queue_arn" { value = aws_sqs_queue.orders.arn }
+output "dlq_url" { value = aws_sqs_queue.dlq.url }
+output "orders_table" { value = aws_dynamodb_table.orders.name }
+output "idempotency_table" { value = aws_dynamodb_table.idempotency.name }
+output "stream_name" { value = aws_kinesis_stream.sales.name }
+output "stream_arn" { value = aws_kinesis_stream.sales.arn }
+output "orders_table_arn" { value = aws_dynamodb_table.orders.arn }
+output "idempotency_table_arn" { value = aws_dynamodb_table.idempotency.arn }

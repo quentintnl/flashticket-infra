@@ -1,0 +1,12 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: orders-probe
+  namespace: flashticket
+  labels:
+    release: kube-prometheus-stack
+spec:
+  selector:
+    matchLabels: { app: orders-probe }
+  endpoints:
+    - { port: metrics, interval: 15s }
